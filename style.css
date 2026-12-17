@@ -1,0 +1,19 @@
+:root {
+    --hero-color: #0d6efd;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    position: relative;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+#giris {
+    background-color: var(--hero-color);
+}
